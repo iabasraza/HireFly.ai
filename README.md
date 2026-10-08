@@ -119,9 +119,7 @@ The system provides two main user roles:
 
 ## 👥 Team Members
 
-- Amna Bibi
-- Maryam Fatima
-- Abbas Raza
+- Amna Bibi and 2 others
 
 ---
 
